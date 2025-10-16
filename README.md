@@ -10,8 +10,7 @@
 
 1. **🔍 AI Detection** - Analyzes content to determine if it's human-created or AI-generated
 2. **📦 IPFS Storage** - Stores detection results on decentralized storage
-3. **⛓️ Blockchain Verification** - Records authenticity proofs on Base blockchain
-4. **💼 Sub-Account Transactions** - Enables frictionless on-chain verification
+3. **💼 Sub-Account Transactions** - Enables frictionless on-chain verification
 
 ### Supported Content Types
 
@@ -36,19 +35,13 @@
 - **Immutable Records**: Store verification results on Base Sepolia blockchain
 - **IPFS Storage**: Decentralized metadata storage via Pinata
 - **Smart Contract**: ContentAuthenticityRegistry for on-chain verification
-- **Transaction History**: View all verifications on BaseScan
+- **Transaction History**: View all verifications 
 
-### 💼 Sub-Account Technology (NEW!)
+### 💼 Sub-Account Technology
 - **One-Click Setup**: Create app-specific wallet accounts instantly
 - **Frictionless Transactions**: Send verification transactions without repeated approvals
 - **Base Account SDK**: Built on Coinbase's Base Account technology
 - **Secure by Design**: Non-extractable browser keys, domain-specific accounts
-
-### 🎨 Modern UI/UX
-- **Neural-Themed Design**: Cyberpunk aesthetic with animated backgrounds
-- **Real-Time Status**: Live updates during detection and blockchain operations
-- **Responsive Layout**: Works seamlessly on desktop, tablet, and mobile
-- **Multiple Auth Methods**: Twitter/X authentication and wallet connection
 
 ---
 
